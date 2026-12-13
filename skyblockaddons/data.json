@@ -2,7 +2,7 @@
   "bannerImageURL": null,
   "bannerLink": null,
   "updateInfo": {
-    "latestRelease": "2.4.10",
+    "latestRelease": "2.4.11",
     "releaseDownload": "https://modrinth.com/mod/skyblockaddons-unofficial/versions",
     "releaseChangelog": "https://modrinth.com/mod/skyblockaddons-unofficial/changelog",
     "releaseCompatibleMcVersions": [],
@@ -12,20 +12,21 @@
     "betaCompatibleMcVersions": [],
     "updateNotes": {
       "1103": "Players are recommended to adjust the positions of the Drill Fuel Bar and Text. You can use Shift + Right-click to reset all visual properties of Feature in Edit GUI.",
-      "1180": "SkyblockAddons for FabricMC 26.3 is out!"
+      "1180": "SkyblockAddons for FabricMC 26.3 is out!",
+      "1272": "SkyblockAddons for FabricMC 26.4 is out!"
     }
   },
   "autoUpdateStable": {
-    "versionName": "SkyblockAddons-2.4.10+1245-for-MC-26.2.jar",
-    "versionNumber": 1245,
-    "sha256": "55bf93b2ba213f0bdcf2d8d0ebc8fce10767fecb292472bf0be0c9e68807543d",
-    "download": "https://cdn.modrinth.com/data/F35D4vTL/versions/1Wc0PZCt/SkyblockAddons-2.4.10+1245-for-MC-26.2.jar"
+    "versionName": "SkyblockAddons-2.4.11+1272-for-MC-26.2.jar",
+    "versionNumber": 1272,
+    "sha256": "fd1eb10b39b847ac489a0cabc843fc376880a133ed72481ea7913bf0ea665353",
+    "download": "https://cdn.modrinth.com/data/F35D4vTL/versions/CZtXo7Tm/SkyblockAddons-2.4.11+1272-for-MC-26.2.jar"
   },
   "autoUpdateLatest": {
-    "versionName": "SkyblockAddons-2.4.10+1245-for-MC-26.2.jar",
-    "versionNumber": 1245,
-    "sha256": "55bf93b2ba213f0bdcf2d8d0ebc8fce10767fecb292472bf0be0c9e68807543d",
-    "download": "https://cdn.modrinth.com/data/F35D4vTL/versions/1Wc0PZCt/SkyblockAddons-2.4.10+1245-for-MC-26.2.jar"
+    "versionName": "SkyblockAddons-2.4.11+1272-for-MC-26.2.jar",
+    "versionNumber": 1272,
+    "sha256": "fd1eb10b39b847ac489a0cabc843fc376880a133ed72481ea7913bf0ea665353",
+    "download": "https://cdn.modrinth.com/data/F35D4vTL/versions/CZtXo7Tm/SkyblockAddons-2.4.11+1272-for-MC-26.2.jar"
   },
   "languageJSONFormat": "https://raw.githubusercontent.com/Fix3dll/SkyblockAddons/26.2/src/main/resources/lang/%s.json",
   "disabledFeatures": {
